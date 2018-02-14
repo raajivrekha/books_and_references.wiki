@@ -1,3 +1,6 @@
-Home
+# Home - Placeholder
+
+
+### Links:
 
 [[.gitignore]]
